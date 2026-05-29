@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "CoffeeShopApp",
+    "slug": "coffee-shop-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Coffee App to access your location."
+        }
+      ]
+    ],
+
+    "android": {
+      "package": "com.dev_jim.coffeeshopapp",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+
+    "ios": {
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow Coffee App to access your location."
+      }
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "c3f0205e-377d-4f44-84a6-ba35be13456e"
+      }
+    },
+
+    "splash": {
+      "backgroundColor": "#F5E6D3"
+    }
+  }
+}
